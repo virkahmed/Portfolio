@@ -4,8 +4,11 @@ import React from "react";
 
 export default function Home() {
   const skills = [
+    "C/C++",
     "JavaScript/TypeScript",
-    "React/Next.js",
+    "React",
+    "Node.js",
+    "Next.js",
     "Python",
     "Java",
     "Data Structures & Algorithms",

@@ -14,7 +14,7 @@ const socialLinks = [
   },
   {
     name: "Email",
-    href: "mailto:ahmed@example.com",
+    href: "mailto:av7847@princeton.edu",
     description: "Send me an email",
   },
 ];
